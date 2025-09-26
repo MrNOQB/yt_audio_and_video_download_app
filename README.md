@@ -4,6 +4,12 @@ A new Flutter project.
 
 ## Getting Started
 
+App is not refractored
+App doesn't work right now because youtube changed the 
+way they encrypt their player scripts. and the youtube explode 
+package still didn't update. 
+
+
 This project is a starting point for a Flutter application.
 
 A few resources to get you started if this is your first Flutter project:
